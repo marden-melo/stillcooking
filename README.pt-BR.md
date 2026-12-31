@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/marden-melo/stillcooking/main/assets/cover.webp" alt="Uma cozinha à noite. Duas panelas fervem no fogão, a mesa está posta e a cadeira está vazia. Ao lado, o relatório do stillcooking." width="100%">
+
 # stillcooking
 
 Veja o que o seu app Node.js continua fazendo, e pagando, depois que o cliente foi embora.

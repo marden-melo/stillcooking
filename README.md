@@ -1,3 +1,5 @@
+<img src="https://raw.githubusercontent.com/marden-melo/stillcooking/main/assets/cover.webp" alt="A kitchen at night. Two pots boil on the stove, the table is set and the chair is empty. Beside it, the report of stillcooking." width="100%">
+
 # stillcooking
 
 See what your Node.js app keeps doing, and paying for, after the client has left.
