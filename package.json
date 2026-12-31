@@ -1,0 +1,62 @@
+{
+  "name": "stillcooking",
+  "version": "0.1.0",
+  "description": "See what your Node.js app keeps doing, and paying for, after the client has left.",
+  "keywords": [
+    "client-disconnect",
+    "request-cancellation",
+    "abortsignal",
+    "abortcontroller",
+    "streaming",
+    "llm",
+    "sse",
+    "orphaned-requests",
+    "developer-tools",
+    "cli"
+  ],
+  "homepage": "https://github.com/marden-melo/stillcooking#readme",
+  "bugs": "https://github.com/marden-melo/stillcooking/issues",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/marden-melo/stillcooking.git"
+  },
+  "license": "MIT",
+  "author": "Marden Melo (https://github.com/marden-melo)",
+  "funding": [
+    "https://github.com/sponsors/marden-melo",
+    "https://link.mercadopago.com.br/hangup"
+  ],
+  "type": "module",
+  "bin": {
+    "stillcooking": "dist/cli.js"
+  },
+  "files": [
+    "dist"
+  ],
+  "packageManager": "pnpm@12.30.1",
+  "engines": {
+    "node": "^22.19 || >=24"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc",
+    "lint": "eslint . && prettier --check .",
+    "format": "prettier --write .",
+    "test": "node --test \"test/*.test.ts\"",
+    "check": "pnpm run typecheck && pnpm run lint && pnpm run test",
+    "prepack": "pnpm run build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.20.8",
+    "axios": "^1.23.0",
+    "eslint": "^10.17.0",
+    "ioredis": "^6.2.0",
+    "mysql2": "^3.27.0",
+    "openai": "^7.82.1",
+    "pg": "^8.23.1",
+    "prettier": "^3.10.3",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.77.0"
+  }
+}

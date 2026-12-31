@@ -1,0 +1,27 @@
+name: Something is wrong
+description: stillcooking crashed, accused something that had stopped, missed something that went on or changed how your app behaves
+labels: [bug]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the command you ran and what it printed. Replace private names.
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+      description: Show the route, and how it stops the work when the client leaves
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Versions
+      description: stillcooking, Node.js, the library in the report and your system
+      placeholder: stillcooking 0.1.0, Node.js 24.21.0, pg 8.23.1, macOS
+    validations:
+      required: true
